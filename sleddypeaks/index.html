@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sleddy Peaks</title>
+<meta name="description" content="Sleddy Peaks: a snowy sled racing game. Escape the avalanche, pick your path and race through 26 worlds." />
+<link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png" />
+<style>
+  :root { color-scheme: light dark; --bg: #eaf4ff; --card: #ffffff; --ink: #14213d; --muted: #4a5a78; --accent: #2a7de1; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0d1a33; --card: #14264a; --ink: #eef4ff; --muted: #b3c3e0; --accent: #7fbfff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 16px 48px; text-align: center; }
+  .logo { display: block; width: min(340px, 80%); margin: 0 auto 16px; }
+  .card { background: var(--card); border-radius: 16px; padding: 14px 18px; box-shadow: 0 2px 10px rgba(0,0,0,.08); margin: 18px 0; }
+  p { margin: 6px 0; }
+  .muted { color: var(--muted); }
+  .links { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+  .links a { display: inline-block; padding: 10px 18px; border-radius: 12px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="icons/logo.png" alt="Sleddy Peaks" />
+  <div class="card">
+    <p><b>Escape the avalanche, pick your path and race through 26 worlds!</b></p>
+    <p class="muted">Çığdan kaç, yolunu seç ve 26 farklı dünyada yarış!</p>
+  </div>
+  <p>A snowy sled racing game for iOS and Android.</p>
+  <div class="links">
+    <a href="privacy.html">Privacy / Gizlilik</a>
+    <a href="support.html">Support / Destek</a>
+  </div>
+  <p class="muted" style="margin-top:28px">Contact: <a href="mailto:toryydev@gmail.com">toryydev@gmail.com</a></p>
+</main>
+</body>
+</html>
